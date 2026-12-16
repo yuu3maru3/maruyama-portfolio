@@ -1,487 +1,471 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yuumi Maruyama Portfolio｜丸山悠未</title>
-<meta name="description" content="広報・PRコンサルタント 丸山悠未のポートフォリオ。株式会社MICHIYUQ代表取締役。広報支援、ミチユク広報ゼミ、ジュエリーブランドCrescent Clarityの実績を紹介します。">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>丸山悠未 Portfolio｜MICHIYUQ</title>
+<meta name="description" content="株式会社MICHIYUQ代表・丸山悠未のポートフォリオ。PRコンサル、Crescent Clarity、ミチユク広報ゼミの3事業と、AI研修・SNSの紹介。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Zen+Old+Mincho:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#222;
-    --sub:#777;
-    --line:#eee;
-    --bg:#fff;
-    --gold:#b39a62;
-    --radius:22px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"Inter","Zen Kaku Gothic New",sans-serif;
-    color:var(--ink);background:var(--bg);
-    line-height:1.9;letter-spacing:.02em;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  a{color:inherit}
-  img{display:block;max-width:100%}
+:root{
+  --bg:#f3f1e8;          /* 生成り */
+  --bg-2:#e8e4d4;        /* 薄いサンド */
+  --khaki:#8c8660;       /* カーキ */
+  --khaki-l:#b9b38f;     /* 明るいカーキ */
+  --olive:#5f5c3d;       /* 深いオリーブ */
+  --ink:#38362a;         /* 文字 */
+  --ink-soft:#6e6b58;
+  --line:#d6d1bd;
+  --white:#fbfaf5;
+  --serif:"Zen Old Mincho","Hiragino Mincho ProN","YuMincho",serif;
+  --en:"Cormorant Garamond",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:2;letter-spacing:.05em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.en{font-family:var(--en);font-weight:400;letter-spacing:.12em}
+a:focus-visible{outline:2px solid var(--olive);outline-offset:4px}
 
-  /* ---------- header ---------- */
-  header{
-    position:fixed;inset:0 0 auto 0;z-index:50;
-    display:flex;justify-content:space-between;align-items:center;
-    padding:22px clamp(20px,4vw,48px);
-    pointer-events:none;transition:background .3s;
-  }
-  header.is-scrolled{background:rgba(255,255,255,.88);backdrop-filter:blur(10px);padding-top:14px;padding-bottom:14px}
-  header > *{pointer-events:auto}
-  .logo{
-    font-weight:700;font-size:clamp(22px,2.4vw,30px);
-    letter-spacing:-.01em;text-decoration:none;line-height:1;
-  }
-  .logo small{display:block;font-size:11px;font-weight:500;letter-spacing:.2em;color:var(--sub);margin-top:6px}
-  nav{display:flex;gap:4px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-radius:999px;padding:4px}
-  nav a{
-    text-decoration:none;font-size:14px;font-weight:500;
-    padding:6px 14px;border-radius:999px;transition:.25s;
-  }
-  nav a.is-active,nav a:hover{background:var(--ink);color:#fff}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(243,241,232,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{display:flex;flex-direction:column;line-height:1.2}
+.logo b{font-family:var(--en);font-weight:500;font-size:24px;letter-spacing:.18em}
+.logo small{font-size:10px;letter-spacing:.24em;color:var(--ink-soft)}
+nav ul{display:flex;gap:clamp(14px,2.4vw,32px);list-style:none}
+nav a{font-family:var(--en);font-size:15px;letter-spacing:.16em;text-transform:uppercase;position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s}
+nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.menu-btn{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:8px;right:8px;height:1px;background:var(--ink);transition:.3s}
+.menu-btn span:nth-child(1){top:15px}.menu-btn span:nth-child(2){top:24px}
+.menu-open .menu-btn span:nth-child(1){top:20px;transform:rotate(30deg)}
+.menu-open .menu-btn span:nth-child(2){top:20px;transform:rotate(-30deg)}
 
-  /* ---------- intro ---------- */
-  .intro{
-    min-height:62vh;display:flex;flex-direction:column;justify-content:flex-end;
-    padding:140px clamp(20px,6vw,80px) 40px;
-    max-width:1200px;margin:0 auto;
-  }
-  .intro .en{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold);font-size:clamp(18px,2vw,22px)}
-  .intro h1{
-    font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;
-    font-size:clamp(28px,4.6vw,54px);line-height:1.45;letter-spacing:.04em;margin:8px 0 18px;
-  }
-  .intro p{color:#555;max-width:620px;font-size:15px}
-  .scroll-hint{margin-top:44px;font-size:12px;color:var(--sub);letter-spacing:.2em}
-  .scroll-hint::after{content:"";display:block;width:1px;height:46px;background:var(--sub);margin:10px 0 0 6px;animation:drop 1.8s infinite}
-  @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(24px,5vw,72px);padding-top:96px;padding-bottom:56px}
+.hero-text .label{font-family:var(--en);font-style:italic;color:var(--khaki);font-size:clamp(18px,1.8vw,22px);letter-spacing:.08em}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.4vw,56px);line-height:1.6;letter-spacing:.1em;margin:18px 0 28px}
+.hero h1 em{font-style:normal;color:var(--olive);border-bottom:1px solid var(--khaki-l)}
+.hero .lead{color:var(--ink-soft);max-width:30em}
+.hero .name{margin-top:40px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.hero .name b{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.3em}
+.hero .name span{font-family:var(--en);font-size:15px;letter-spacing:.24em;color:var(--ink-soft)}
+.hero-photo{position:relative}
+.hero-photo .frame{position:relative;border-radius:200px 200px 6px 6px;overflow:hidden;aspect-ratio:3/4;background:var(--bg-2)}
+.hero-photo .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.55);transform-origin:53% 62%}
+.hero-photo::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--khaki-l);border-radius:200px 200px 6px 6px;z-index:-1}
+.hero-photo .tag{position:absolute;right:-6px;bottom:36px;background:var(--olive);color:var(--white);font-family:var(--en);letter-spacing:.2em;font-size:13px;padding:10px 18px;writing-mode:vertical-rl}
+.scroll{position:absolute;left:clamp(20px,5vw,56px);bottom:22px;font-family:var(--en);font-size:12px;letter-spacing:.3em;color:var(--ink-soft);display:flex;align-items:center;gap:12px}
+.scroll::after{content:"";width:60px;height:1px;background:var(--ink-soft);animation:line 2s infinite}
+@keyframes line{0%{transform:scaleX(0);transform-origin:left}50%{transform:scaleX(1);transform-origin:left}51%{transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
+.hero-wrap{position:relative}
 
-  /* ---------- section title ---------- */
-  .sec-title{
-    max-width:1200px;margin:0 auto;padding:0 clamp(20px,6vw,80px);
-    display:flex;align-items:baseline;gap:16px;
-  }
-  .sec-title h2{font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.01em}
-  .sec-title span{font-size:13px;color:var(--sub)}
+/* section */
+section{padding:clamp(80px,11vw,140px) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(40px,6vw,72px);flex-wrap:wrap}
+.sec-head .t{display:flex;flex-direction:column}
+.sec-head .t .en{font-size:clamp(44px,6.6vw,84px);line-height:1;color:var(--olive);letter-spacing:.06em}
+.sec-head .t h2{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:.3em;margin-top:14px;display:flex;align-items:center;gap:12px}
+.sec-head .t h2::before{content:"";width:28px;height:1px;background:var(--khaki)}
+.sec-head p{max-width:30em;color:var(--ink-soft);font-size:14px}
+.alt{background:var(--bg-2)}
+.dark{background:var(--olive);color:var(--white)}
+.dark .sec-head .t .en{color:var(--white)}
+.dark .sec-head p{color:rgba(251,250,245,.75)}
+.dark .sec-head .t h2::before{background:var(--khaki-l)}
 
-  /* ---------- filter ---------- */
-  .filter{max-width:1200px;margin:22px auto 0;padding:0 clamp(20px,6vw,80px);display:flex;flex-wrap:wrap;gap:8px}
-  .filter button{
-    font:inherit;font-size:13px;border:1px solid #ddd;background:#fff;color:var(--ink);
-    padding:5px 14px;border-radius:999px;cursor:pointer;transition:.2s;
-  }
-  .filter button.is-active,.filter button:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+/* leaf ornament */
+.leaf{width:42px;height:42px;color:var(--khaki)}
 
-  /* ---------- works (scattered cards) ---------- */
-  .works{
-    max-width:1200px;margin:0 auto;padding:60px clamp(20px,6vw,80px) 120px;
-    display:grid;grid-template-columns:repeat(3,1fr);gap:70px 56px;align-items:start;
-  }
-  .card{
-    --r:0deg;--y:0px;
-    transform:translateY(var(--y)) rotate(var(--r));
-    transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;
-    cursor:pointer;text-align:left;border:0;background:none;font:inherit;color:inherit;
-    opacity:0;
-  }
-  .card.is-in{opacity:1}
-  .card.is-hidden{display:none}
-  .card:nth-child(3n+1){--r:-5deg;--y:40px}
-  .card:nth-child(3n+2){--r:4deg;--y:-10px}
-  .card:nth-child(3n+3){--r:-3deg;--y:90px}
-  .card:nth-child(4n){--r:6deg}
-  .card:hover{transform:translateY(calc(var(--y) - 8px)) rotate(0deg) scale(1.03)}
-  .thumb{
-    position:relative;overflow:hidden;border-radius:var(--radius);
-    background:#f4f2ee;box-shadow:0 18px 40px -18px rgba(0,0,0,.28);
-  }
-  .thumb img{width:100%;height:100%;object-fit:cover}
-  .thumb.r45{aspect-ratio:4/5}
-  .thumb.r169{aspect-ratio:16/10}
-  .thumb.r34{aspect-ratio:3/4}
-  .thumb.r11{aspect-ratio:1/1}
-  .thumb iframe{position:absolute;left:0;border:0;pointer-events:none;background:#fff}
-  .thumb .ig-badge{
-    position:absolute;right:12px;top:12px;z-index:2;
-    background:rgba(255,255,255,.92);font-size:11px;font-weight:500;
-    padding:3px 10px;border-radius:999px;
-  }
-  .meta{padding:14px 6px 0}
-  .meta .cat{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:500}
-  .meta h3{font-size:15px;font-weight:700;line-height:1.6;margin-top:2px}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,88px);align-items:start}
+.about-card{background:var(--white);padding:36px 32px;border-radius:4px;position:sticky;top:110px}
+.about-card .jp{font-family:var(--serif);font-size:26px;letter-spacing:.3em}
+.about-card .rome{font-family:var(--en);letter-spacing:.24em;color:var(--ink-soft);font-size:15px;margin-bottom:22px}
+.about-card dl{display:grid;gap:14px;font-size:13.5px;line-height:1.8}
+.about-card dt{font-family:var(--en);color:var(--khaki);letter-spacing:.18em;font-size:13px}
+.about-card dd{border-bottom:1px dashed var(--line);padding-bottom:12px}
+.about-card dd:last-child{border:0;padding:0}
+.about-intro{font-family:var(--serif);font-size:clamp(16px,1.5vw,18px);line-height:2.2;margin-bottom:48px}
+.timeline{list-style:none;position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:4px;top:10px;bottom:10px;width:1px;background:var(--khaki-l)}
+.timeline li{position:relative;padding-bottom:30px}
+.timeline li::before{content:"";position:absolute;left:-28px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--khaki)}
+.timeline li:last-child::before{background:var(--olive);border-color:var(--olive)}
+.timeline .y{font-family:var(--en);font-size:18px;color:var(--olive);letter-spacing:.1em}
+.timeline h3{font-family:var(--serif);font-weight:600;font-size:16px;letter-spacing:.08em;margin:2px 0 4px}
+.timeline p{font-size:14px;color:var(--ink-soft)}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.creds span{font-size:12px;border:1px solid var(--khaki-l);border-radius:999px;padding:4px 14px;background:var(--white)}
 
-  /* typographic cards */
-  .type{
-    display:flex;flex-direction:column;justify-content:space-between;
-    padding:28px;height:100%;
-  }
-  .type .big{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:clamp(20px,2vw,26px);line-height:1.5}
-  .type .small{font-size:12px;line-height:1.8;opacity:.85}
-  .type .num{font-family:"Inter";font-weight:700;font-size:clamp(46px,5vw,64px);line-height:1}
-  .t-navy{background:#1f2a44;color:#fff}
-  .t-cream{background:#f3ece0;color:#3a3326}
-  .t-moon .small{max-width:60%}
-  .t-moon{background:radial-gradient(circle at 80% 78%,#fff8e6 0 11%,transparent 11.5%),radial-gradient(circle at 85% 74%,#2b2a33 0 10%,transparent 10.5%),#2b2a33;color:#f3e9d2}
-  .t-sky{background:#e6eef5;color:#24384a}
+/* business */
+.biz{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.6vw,36px)}
+.biz-card{background:var(--white);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s}
+.biz-card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(56,54,42,.45)}
+.biz-top{aspect-ratio:5/3;display:flex;flex-direction:column;justify-content:space-between;padding:26px 28px;color:var(--white);position:relative;overflow:hidden}
+.biz-top .no{font-family:var(--en);font-size:15px;letter-spacing:.24em;opacity:.85}
+.biz-top .nm{font-family:var(--en);font-size:clamp(26px,2.4vw,32px);line-height:1.15;letter-spacing:.06em}
+.biz-top svg{position:absolute;right:-20px;bottom:-24px;width:150px;height:150px;opacity:.18}
+.b1 .biz-top{background:var(--olive)}
+.b2 .biz-top{background:var(--khaki)}
+.b3 .biz-top{background:#7a7556}
+.biz-body{padding:26px 28px 30px;display:flex;flex-direction:column;gap:12px;flex:1}
+.biz-body h3{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.08em}
+.biz-body p{font-size:14px;color:var(--ink-soft)}
+.biz-body ul{list-style:none;font-size:13px;display:flex;flex-wrap:wrap;gap:6px}
+.biz-body li{background:var(--bg);border-radius:999px;padding:2px 12px}
+.more{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:10px;font-family:var(--en);letter-spacing:.2em;font-size:14px;color:var(--olive)}
+.more::after{content:"";width:34px;height:1px;background:currentColor;transition:width .3s}
+.more:hover::after{width:54px}
 
-  /* ---------- profile ---------- */
-  .profile{background:#faf9f6;padding:120px 0}
-  .profile-inner{
-    max-width:1200px;margin:50px auto 0;padding:0 clamp(20px,6vw,80px);
-    display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:clamp(32px,6vw,80px);align-items:start;
-  }
-  .portrait{border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;transform:rotate(-2deg);box-shadow:0 24px 50px -24px rgba(0,0,0,.3)}
-  .portrait img{aspect-ratio:3/4;object-fit:cover;object-position:center 20%;width:100%}
-  .name{font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:.06em}
-  .name-en{font-size:13px;color:var(--sub);letter-spacing:.2em;margin-bottom:20px}
-  .roles{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-  .roles li{font-size:12px;border:1px solid #ddd;background:#fff;border-radius:999px;padding:3px 12px}
-  .lead{font-size:15px;color:#444;margin-bottom:36px}
-  .timeline{list-style:none;border-left:1px solid #ddd;margin-left:6px}
-  .timeline li{position:relative;padding:0 0 26px 26px}
-  .timeline li::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
-  .timeline time{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em}
-  .timeline p{font-size:14px;color:#444}
-  .media{margin-top:20px;padding:22px 24px;background:#fff;border-radius:16px}
-  .media h4{font-size:13px;letter-spacing:.14em;color:var(--sub);margin-bottom:8px}
-  .media li{font-size:14px;list-style:none}
+/* AI */
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px)}
+.ai-lead{font-family:var(--serif);font-size:clamp(16px,1.5vw,18px);line-height:2.2}
+.ai-themes{margin-top:32px;display:grid;gap:12px}
+.ai-themes div{display:flex;gap:16px;align-items:flex-start;border-top:1px solid rgba(251,250,245,.2);padding-top:12px;font-size:14px}
+.ai-themes b{font-family:var(--en);font-size:22px;line-height:1.2;color:var(--khaki-l);min-width:32px}
+.records{list-style:none;display:grid;gap:0}
+.records li{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(251,250,245,.2)}
+.records li:first-child{border-top:1px solid rgba(251,250,245,.2)}
+.records .d{font-family:var(--en);font-size:17px;letter-spacing:.08em;color:var(--khaki-l)}
+.records h3{font-family:var(--serif);font-weight:400;font-size:16px;line-height:1.75;letter-spacing:.06em}
+.records p{font-size:13px;color:rgba(251,250,245,.7);margin-top:4px}
+.records a{border-bottom:1px solid rgba(251,250,245,.5)}
+.tools{margin-top:clamp(56px,7vw,88px)}
+.tools h3.cap{font-family:var(--en);font-size:24px;letter-spacing:.14em;margin-bottom:6px}
+.tools .cap-jp{font-size:13px;color:rgba(251,250,245,.7);margin-bottom:24px}
+.tool-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tool{border:1px solid rgba(251,250,245,.25);border-radius:4px;padding:22px 22px 24px;transition:background .3s}
+.tool:hover{background:rgba(251,250,245,.06)}
+.tool .tn{font-family:var(--en);font-size:24px;letter-spacing:.08em}
+.tool .tj{font-size:12px;color:var(--khaki-l);margin-bottom:8px}
+.tool p{font-size:13px;color:rgba(251,250,245,.78);line-height:1.9}
 
-  /* ---------- contact ---------- */
-  .contact{padding:120px 0 80px}
-  .links{
-    max-width:1200px;margin:44px auto 0;padding:0 clamp(20px,6vw,80px);
-    display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;
-  }
-  .links a{
-    display:flex;justify-content:space-between;align-items:center;
-    text-decoration:none;border:1px solid #e5e5e5;border-radius:18px;padding:22px 24px;transition:.25s;
-  }
-  .links a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .links b{display:block;font-size:15px}
-  .links small{font-size:12px;opacity:.7}
-  .links .arrow{font-size:18px}
-  footer{display:flex;justify-content:flex-end;gap:20px;padding:30px clamp(20px,4vw,48px);font-size:12px;color:#aaa}
+/* media */
+.media-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.media{background:var(--white);padding:28px 30px;border-radius:4px;display:flex;gap:22px;align-items:center}
+.media .d{font-family:var(--en);font-size:15px;color:var(--khaki);letter-spacing:.12em;white-space:nowrap}
+.media h3{font-family:var(--serif);font-weight:400;font-size:16px;line-height:1.8}
 
-  /* ---------- modal ---------- */
-  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,20,20,.55);backdrop-filter:blur(4px)}
-  .modal.is-open{display:flex}
-  .modal-box{
-    background:#fff;border-radius:26px;max-width:980px;width:100%;max-height:90vh;overflow:auto;
-    display:grid;grid-template-columns:1.1fr 1fr;animation:pop .35s cubic-bezier(.2,.8,.2,1);
-  }
-  @keyframes pop{from{transform:translateY(20px) scale(.97);opacity:0}}
-  .modal-media{background:#f4f2ee;min-height:340px;display:flex;align-items:center;justify-content:center}
-  .modal-media img{width:100%;height:100%;object-fit:cover}
-  .modal-media iframe{width:100%;max-width:400px;height:620px;border:0;background:#fff}
-  .modal-media .type{min-height:420px;width:100%}
-  .modal-body{padding:40px 36px;position:relative}
-  .modal-body .cat{font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:500}
-  .modal-body h3{font-size:22px;line-height:1.5;margin:4px 0 18px}
-  .modal-body p{font-size:14px;color:#444;white-space:pre-line}
-  .modal-body .tags{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0}
-  .modal-body .tags span{font-size:11px;background:#f3f1ec;border-radius:999px;padding:2px 10px}
-  .btn{display:inline-block;margin-top:6px;text-decoration:none;background:var(--ink);color:#fff;font-size:13px;padding:10px 20px;border-radius:999px}
-  .close{position:absolute;right:18px;top:16px;width:38px;height:38px;border-radius:50%;border:0;background:#f1f1f1;font-size:18px;cursor:pointer}
+/* SNS */
+.podcast{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center;background:var(--white);border-radius:4px;overflow:hidden;margin-bottom:clamp(28px,4vw,44px)}
+.podcast img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.podcast .pc{padding:clamp(28px,4vw,48px) clamp(24px,4vw,48px) clamp(28px,4vw,48px) 0}
+.podcast .kind{font-family:var(--en);letter-spacing:.24em;color:var(--khaki);font-size:14px}
+.podcast h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.6vw,32px);letter-spacing:.14em;margin:6px 0 14px}
+.podcast p{font-size:14px;color:var(--ink-soft)}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:24px;background:var(--olive);color:var(--white);padding:12px 26px;border-radius:999px;font-size:13px;letter-spacing:.12em;transition:background .3s}
+.btn:hover{background:var(--ink)}
+.btn svg{width:14px;height:14px}
+.sns-group{margin-top:36px}
+.sns-group h3{font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.16em;margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.sns-group h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.sns-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sns{background:var(--white);border-radius:4px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px;border:1px solid transparent;transition:border-color .3s,transform .3s}
+.sns:hover{border-color:var(--khaki);transform:translateY(-3px)}
+.sns .ic{width:40px;height:40px;border-radius:50%;background:var(--bg);display:grid;place-items:center;color:var(--olive)}
+.sns .ic svg{width:18px;height:18px}
+.sns .pf{font-family:var(--en);font-size:13px;letter-spacing:.16em;color:var(--khaki)}
+.sns h4{font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.06em;line-height:1.6}
+.sns .id{font-size:12px;color:var(--ink-soft);word-break:break-all}
+.sns p{font-size:12.5px;color:var(--ink-soft);line-height:1.8}
 
-  /* ---------- responsive ---------- */
-  @media (max-width:900px){
-    .works{grid-template-columns:repeat(2,1fr);gap:56px 34px}
-    .card:nth-child(n){--y:0px}
-    .card:nth-child(2n){--y:50px}
-    .profile-inner{grid-template-columns:1fr}
-    .portrait{max-width:320px}
-    .modal-box{grid-template-columns:1fr}
-  }
-  @media (max-width:560px){
-    nav a{padding:5px 9px;font-size:12px}
-    .logo{font-size:17px;white-space:nowrap}
-    .logo small{display:none}
-    header{padding:16px 16px}
-    .works{grid-template-columns:1fr;gap:48px;padding-left:36px;padding-right:36px}
-    .card:nth-child(n){--y:0px}
-    .card:nth-child(odd){--r:-3deg}
-    .card:nth-child(even){--r:3deg}
-  }
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+a[data-todo]{pointer-events:none;cursor:default}
+.sns[data-todo]{opacity:.6}
+.sns[data-todo] .id::after,.btn[data-todo]::after{content:"（準備中）"}
+/* contact */
+.contact{text-align:center}
+.contact .en{font-size:clamp(44px,6.6vw,84px);color:var(--olive);line-height:1}
+.contact p{margin:22px auto 0;max-width:34em;color:var(--ink-soft)}
+.contact .btn{margin-top:32px}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:12px;color:var(--ink-soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .en{letter-spacing:.16em}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scroll::after{animation:none}}
+
+/* responsive */
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;padding-top:110px;min-height:auto}
+  .hero-photo{max-width:420px;width:86%;margin:0 auto;order:-1}
+  .about,.ai-grid{grid-template-columns:1fr}
+  .about-card{position:static}
+  .biz{grid-template-columns:1fr}
+  .tool-row{grid-template-columns:1fr}
+  .sns-grid{grid-template-columns:repeat(2,1fr)}
+  .podcast{grid-template-columns:1fr}
+  .podcast .pc{padding:0 28px 32px}
+  .media-list{grid-template-columns:1fr}
+  .scroll{display:none}
+  .menu-btn{display:block}
+  nav{position:fixed;inset:76px 0 auto;background:var(--bg);border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,transform .3s,visibility 0s .3s}
+  nav ul{flex-direction:column;gap:0;padding:8px 24px 20px}
+  nav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+  .menu-open nav{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .3s,transform .3s}
+  .menu-open header{background:var(--bg)}
+}
+@media (max-width:520px){
+  .sns-grid{grid-template-columns:1fr}
+  .records li{grid-template-columns:1fr;gap:4px}
+  .media{flex-direction:column;align-items:flex-start;gap:6px}
+}
 </style>
 </head>
 <body>
 
-<header>
-  <a class="logo" href="#top">Yuumi Maruyama<small>PR / COMMUNICATION</small></a>
-  <nav>
-    <a href="#works" class="is-active" data-nav="works">Works</a>
-    <a href="#profile" data-nav="profile">Profile</a>
-    <a href="#contact" data-nav="contact">Contact</a>
-  </nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M8 40C8 22 20 8 40 8c0 20-14 32-32 32Z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 40 30 18" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3Zm-1.08 16.2h1.7L7.4 4.7H5.58L16.67 19.2Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 20V6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5V20M9 20v-8.5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2V20"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+
+<header id="hd">
+  <div class="wrap">
+    <a href="#top" class="logo"><b>MICHIYUQ</b><small>YUUMI MARUYAMA</small></a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#business">Business</a></li>
+        <li><a href="#ai">AI Training</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#sns">SNS</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+  </div>
 </header>
 
 <main id="top">
-  <section class="intro">
-    <p class="en">Portfolio of Yuumi Maruyama</p>
-    <h1>伝えたい想いを、<br>届く言葉と、ひろがる場に。</h1>
-    <p>広報・PRコンサルタントの丸山悠未です。企業の広報支援を軸に、フリーランス広報を育てる「ミチユク広報ゼミ」、ジュエリーブランド「Crescent Clarity」の立ち上げまで。これまでの仕事をまとめました。</p>
-    <span class="scroll-hint">SCROLL</span>
-  </section>
-
-  <div id="works">
-    <div class="sec-title"><h2>Works</h2><span>これまでの仕事</span></div>
-    <div class="filter" role="tablist">
-      <button class="is-active" data-filter="all">All</button>
-      <button data-filter="pr">PR支援</button>
-      <button data-filter="school">広報ゼミ</button>
-      <button data-filter="brand">Crescent Clarity</button>
-      <button data-filter="sns">SNS・出演</button>
+  <!-- HERO -->
+  <div class="hero-wrap">
+    <div class="wrap hero">
+      <div class="hero-text rv">
+        <p class="label">PR Consultant / CEO of MICHIYUQ</p>
+        <h1>広報で、<br>会社と人の<em>道</em>を<br>ひらいていく。</h1>
+        <p class="lead">株式会社MICHIYUQ代表。企業の広報・PR支援を軸に、ジュエリーブランド「Crescent Clarity」、フリーランス広報を育てる「ミチユク広報ゼミ」を運営しています。生成AIを広報実務に取り入れる研修・セミナーも行っています。</p>
+        <div class="name"><b>丸山 悠未</b><span>YUUMI MARUYAMA</span></div>
+      </div>
+      <div class="hero-photo rv">
+        <div class="frame"><img src="img/profile.jpg" alt="丸山悠未のポートレート" width="1050" height="1400"></div>
+        <span class="tag">PUBLIC RELATIONS</span>
+      </div>
     </div>
-    <div class="works" id="worksGrid"></div>
+    <span class="scroll">SCROLL</span>
   </div>
 
-  <section class="profile" id="profile">
-    <div class="sec-title"><h2>Profile</h2><span>プロフィール</span></div>
-    <div class="profile-inner">
-      <div class="portrait">
-        <img src="https://school.michiyuq.co.jp/assets/img/message_teacher.webp" alt="丸山悠未のポートレート" loading="lazy">
+  <!-- ABOUT -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t"><span class="en">About</span><h2>プロフィール</h2></div>
+        <svg class="leaf" aria-hidden="true"><use href="#i-leaf"/></svg>
       </div>
-      <div>
-        <p class="name">丸山 悠未</p>
-        <p class="name-en">YUUMI MARUYAMA</p>
-        <ul class="roles">
-          <li>株式会社MICHIYUQ 代表取締役</li>
-          <li>Beyondge株式会社 広報マネージャー</li>
-          <li>PR TIMES公認プレスリリースエバンジェリスト</li>
-          <li>PRSJ認定PRプランナー</li>
-        </ul>
-        <p class="lead">旅行会社での企画営業、ファイナンシャルプランナー、HR系スタートアップでの新規事業を経て、未経験からひとり広報に。2024年に株式会社MICHIYUQを設立し、文具・広告・テック・不動産など、さまざまな業界の広報をチームで支援しています。「広報で、私らしくはたらく」人を増やすことも、大切にしているテーマです。</p>
-
-        <ol class="timeline">
-          <li><time>2007</time><p>近畿日本ツーリストに新卒入社。法人の新規営業から企画・実行・添乗まで一貫して担当し、イベント・コンベンションの企画運営を経験。</p></li>
-          <li><time>子育て期</time><p>第一子の出産後、ファイナンシャルプランナーとして子育て世代のライフプランニングを担当。</p></li>
-          <li><time>2018</time><p>HR系スタートアップ・サーキュレーションに入社。WEB事業部で新規事業推進とマネジメントを担当。</p></li>
-          <li><time>2021</time><p>ECマーケティング会社で、未経験からひとり広報に。リブランディング、SNSの立ち上げ、年間100回以上のセミナー企画運営、代表の出版プロデュースなどを担当。</p></li>
-          <li><time>2024</time><p>株式会社MICHIYUQを設立。同時期にBeyondge株式会社で広報マネージャーとしての活動もスタート。</p></li>
-        </ol>
-
-        <div class="media">
-          <h4>MEDIA</h4>
-          <ul>
-            <li>『日経ウーマン』2026年9月号 ― ミチユク広報ゼミ</li>
-            <li>『andGIRL PLUS』2026年10月号 ― Crescent Clarity</li>
-          </ul>
+      <div class="about">
+        <div class="about-card rv">
+          <p class="jp">丸山 悠未</p>
+          <p class="rome">Yuumi Maruyama</p>
+          <dl>
+            <dt>COMPANY</dt>
+            <dd>株式会社MICHIYUQ 代表取締役<br>（2024年4月設立・東京都新宿区）</dd>
+            <dt>ROLE</dt>
+            <dd>Beyondge株式会社 広報マネージャー</dd>
+            <dt>CERTIFICATION</dt>
+            <dd>PR TIMES公認 プレスリリースエバンジェリスト<br>PRSJ認定PRプランナー</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="about-intro rv">旅行会社の法人営業、ファイナンシャルプランナー、スタートアップでの新規事業を経て、未経験から「ひとり広報」に。リブランディング、SNSの立ち上げ、セミナー企画、出版プロデュース、メディアリレーションズまで、広報の仕事を一通り現場で経験してきました。いまは企業の広報支援と、広報人材を育てる活動を続けています。</p>
+          <ol class="timeline">
+            <li class="rv"><span class="y">2007</span><h3>近畿日本ツーリストに入社</h3><p>法人の新規営業から企画・調整・添乗まで担当。イベント・コンベンションの企画運営を経験。</p></li>
+            <li class="rv"><span class="y">—</span><h3>ファイナンシャルプランナーとして個人営業</h3><p>子育て期のライフプランニングを支援。</p></li>
+            <li class="rv"><span class="y">2018</span><h3>HR系スタートアップ・サーキュレーションに入社</h3><p>WEB事業部で新規事業推進・マネジメントを担当。法人とプロ人材をつなぐコンシェルジュ。</p></li>
+            <li class="rv"><span class="y">2021</span><h3>ECマーケティング会社で、ひとり広報に</h3><p>約1年でリブランディングを主導。SNSをゼロから立ち上げ、年間100回以上のセミナーを企画運営。代表の出版プロデュース、採用広報・事業広報・メディアリレーションズを担当。</p></li>
+            <li class="rv"><span class="y">2024</span><h3>株式会社MICHIYUQを設立</h3><p>Beyondge株式会社の広報マネージャーも兼任。文具メーカー、広告代理店、上場テック企業、不動産会社などの広報を支援。</p>
+              <div class="creds"><span>広報戦略</span><span>プレスリリース</span><span>メディアリレーションズ</span><span>SNS運用</span><span>採用広報</span><span>セミナー企画</span><span>AI活用</span></div>
+            </li>
+          </ol>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <div class="sec-title"><h2>Contact</h2><span>お問い合わせ・リンク</span></div>
-    <div class="links">
-      <a href="https://michiyuq.co.jp/" target="_blank" rel="noopener"><span><b>株式会社MICHIYUQ</b><small>広報支援のご相談はこちら</small></span><span class="arrow">↗</span></a>
-      <a href="https://school.michiyuq.co.jp/" target="_blank" rel="noopener"><span><b>ミチユク広報ゼミ</b><small>フリーランス広報育成講座</small></span><span class="arrow">↗</span></a>
-      <a href="https://crescent-clarity.com/" target="_blank" rel="noopener"><span><b>Crescent Clarity</b><small>ブランドサイト</small></span><span class="arrow">↗</span></a>
-      <a href="https://www.instagram.com/crescent.clarity/" target="_blank" rel="noopener"><span><b>Instagram</b><small>@crescent.clarity</small></span><span class="arrow">↗</span></a>
+  <!-- BUSINESS -->
+  <section id="business">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t"><span class="en">Business</span><h2>3つの事業</h2></div>
+        <p>広報の支援、ブランドづくり、人材育成。3つの事業を、それぞれの現場でつなげながら運営しています。</p>
+      </div>
+      <div class="biz">
+        <article class="biz-card b1 rv">
+          <div class="biz-top"><span class="no">01</span><span class="nm">PR<br>Consulting</span><svg aria-hidden="true"><use href="#i-leaf"/></svg></div>
+          <div class="biz-body">
+            <h3>PR・広報コンサルティング</h3>
+            <p>企業の広報を、戦略設計から実務まで伴走して支援します。中小企業から上場企業まで、プロジェクト単位で対応しています。</p>
+            <ul><li>広報戦略・年間計画</li><li>プレスリリース</li><li>メディアアプローチ</li><li>SNS運用</li><li>報告書・提案書</li></ul>
+            <a class="more" href="https://michiyuq.co.jp/" target="_blank" rel="noopener">MICHIYUQ</a>
+          </div>
+        </article>
+        <article class="biz-card b2 rv">
+          <div class="biz-top"><span class="no">02</span><span class="nm">Crescent<br>Clarity</span><svg aria-hidden="true"><use href="#i-leaf"/></svg></div>
+          <div class="biz-body">
+            <h3>カジュアルジュエリーブランド</h3>
+            <p>天然石を使った、日常に取り入れやすいジュエリーブランドです。ブランドづくりから発信まで、自社で手がけています。</p>
+            <ul><li>ブランド企画</li><li>Instagram運用</li><li>ジャーナル記事</li></ul>
+            <a class="more" href="https://crescent-clarity.com/" target="_blank" rel="noopener">Official Site</a>
+          </div>
+        </article>
+        <article class="biz-card b3 rv">
+          <div class="biz-top"><span class="no">03</span><span class="nm">Michiyuq<br>PR Seminar</span><svg aria-hidden="true"><use href="#i-leaf"/></svg></div>
+          <div class="biz-body">
+            <h3>ミチユク広報ゼミ</h3>
+            <p>フリーランス広報を育てるオンライン講座です。実際の広報プロジェクトで得たノウハウをもとに、講座・音声配信・少人数の相談会で学べます。</p>
+            <ul><li>オンライン講座</li><li>グループ相談会</li><li>Q&amp;A音声配信</li></ul>
+            <a class="more" href="https://school.michiyuq.co.jp/" target="_blank" rel="noopener">Seminar Site</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section id="ai" class="dark">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t"><span class="en">AI Training</span><h2>AI研修・セミナー実績</h2></div>
+        <p>広報の現場で実際に使っている方法をもとに、非エンジニア向けにAI活用をお伝えしています。</p>
+      </div>
+      <div class="ai-grid">
+        <div class="rv">
+          <p class="ai-lead">Claude Code・Claude Cowork・NotebookLM・Notionなどを組み合わせて、リサーチ、企画、リリース作成、情報整理を仕組み化しています。研修では、ツールの導入から「AIに自社のルールを覚えさせる」設定まで、その日から使える形でお伝えします。</p>
+          <div class="ai-themes">
+            <div><b>01</b><span>AIエージェントを広報実務に取り入れる入門（Claude Code／Cowork）</span></div>
+            <div><b>02</b><span>CLAUDE.md・スキルで「自社専用の広報AI」をつくる</span></div>
+            <div><b>03</b><span>ナレッジの貯め方（NotebookLM・Notion）と壁打ちのコツ</span></div>
+            <div><b>04</b><span>機密情報の扱い方と、AIに任せる業務・任せない業務の線引き</span></div>
+          </div>
+        </div>
+        <ol class="records rv">
+          <li><span class="d">2026.04</span><div><h3>オンラインセミナー「今日から追いつける！Claude Code &amp; Claude Coworkで広報実務にAIエージェントを迎えよう（入門編）」登壇</h3><p><a href="https://www.youtube.com/live/X_ETHb_dpQc" target="_blank" rel="noopener">アーカイブを見る（YouTube）</a></p></div></li>
+          <li><span class="d">2026</span><div><h3>AIプレスセミナー2026 登壇</h3><p>広報担当者向け</p></div></li>
+          <li><span class="d">2026</span><div><h3>無料オンラインミニセミナー「広報のためのAI活用実践」</h3><p>ランチタイム30分のミニ講義</p></div></li>
+          <li><span class="d">2026</span><div><h3>ミチユク広報ゼミ「広報実務で使えるAI活用術」解説講座</h3><p>NotebookLM・Notion・Coworkを使った入門編</p></div></li>
+          <li><span class="d">2026.09<br>– 12</span><div><h3>Claude Codeブートキャンプ 登壇（全4回）</h3><p>9/27・11/1・11/18・12/16｜セットアップ実習と実務活用</p></div></li>
+        </ol>
+      </div>
+
+      <div class="tools rv">
+        <h3 class="cap en">Tools I Built with AI</h3>
+        <p class="cap-jp">AIと一緒に開発した、広報実務のためのツール</p>
+        <div class="tool-row">
+          <div class="tool"><p class="tn">PRism</p><p class="tj">広報支援Webアプリ</p><p>リリース作成や危機管理事例のリサーチなど、広報業務をまとめて支援するWebアプリ。</p></div>
+          <div class="tool"><p class="tn">PRism Reel</p><p class="tj">Instagramリール生成</p><p>撮影した素材から、Instagramのリール動画をつくるためのツール。</p></div>
+          <a class="tool" href="https://prism-fawn-eta.vercel.app/risk" target="_blank" rel="noopener"><p class="tn">PRism Risk ↗</p><p class="tj">危機管理の学習ツール</p><p>社名とリリースURLから、過去の危機対応事例をAIで調べて整理できます。</p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA -->
+  <section id="media" class="alt">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t"><span class="en">Media</span><h2>メディア掲載</h2></div>
+      </div>
+      <div class="media-list">
+        <div class="media rv"><span class="d">2026.08</span><h3>『日経ウーマン』2026年9月号に「ミチユク広報ゼミ」が掲載</h3></div>
+        <div class="media rv"><span class="d">2026.09</span><h3>『andGIRL PLUS』2026年10月号に「Crescent Clarity」が掲載</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SNS -->
+  <section id="sns">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t"><span class="en">SNS &amp; Contents</span><h2>SNS・発信</h2></div>
+        <p>広報の現場のこと、ブランドのこと、フリーランスの働き方。テーマごとに発信しています。</p>
+      </div>
+
+      <article class="podcast rv">
+        <img src="img/podcast.jpg" alt="Podcast「広報のある日常」のカバー画像" width="1200" height="1200" loading="lazy">
+        <div class="pc">
+          <p class="kind">PODCAST</p>
+          <h3>広報のある日常</h3>
+          <p class="en" style="font-size:15px;color:var(--khaki);margin-bottom:12px">Everyday Life with Public Relations</p>
+          <p>広報の仕事やキャリア、日々の現場で考えていることを話す音声番組です。</p>
+          <a class="btn" href="#" data-todo="Podcast URL" aria-disabled="true">番組を聴く<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <div class="sns-group rv">
+        <h3>丸山悠未</h3>
+        <div class="sns-grid">
+          <a class="sns" href="https://x.com/yuu3_maru3" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-x"/></svg></span><span class="pf">X</span><h4>丸山悠未</h4><span class="id">@yuu3_maru3</span><p>広報の実務やAI活用について発信</p></a>
+          <a class="sns" href="https://note.com/ymaru_3" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-note"/></svg></span><span class="pf">note</span><h4>丸山悠未</h4><span class="id">note.com/ymaru_3</span><p>事業の振り返りや広報の考え方</p></a>
+          <a class="sns" href="#" data-todo="YouTube URL" aria-disabled="true"><span class="ic"><svg><use href="#i-yt"/></svg></span><span class="pf">YouTube</span><h4>ミチユク広報ゼミ</h4><span class="id">セミナーアーカイブ</span><p>AI活用セミナーなどの動画</p></a>
+        </div>
+      </div>
+
+      <div class="sns-group rv">
+        <h3>Crescent Clarity</h3>
+        <div class="sns-grid">
+          <a class="sns" href="https://www.instagram.com/crescent.clarity/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-ig"/></svg></span><span class="pf">Instagram</span><h4>Crescent Clarity</h4><span class="id">@crescent.clarity</span><p>新作やコーディネートの紹介</p></a>
+          <a class="sns" href="#" data-todo="Crescent Clarity X URL" aria-disabled="true"><span class="ic"><svg><use href="#i-x"/></svg></span><span class="pf">X</span><h4>Crescent Clarity</h4><span class="id">公式X</span><p>ブランドのお知らせ</p></a>
+          <a class="sns" href="https://crescent-clarity.com/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-web"/></svg></span><span class="pf">Web</span><h4>公式サイト</h4><span class="id">crescent-clarity.com</span><p>商品一覧・ジャーナル</p></a>
+        </div>
+      </div>
+
+      <div class="sns-group rv">
+        <h3>今日からフリーランス</h3>
+        <div class="sns-grid">
+          <a class="sns" href="#" data-todo="今日からフリーランス Instagram URL" aria-disabled="true"><span class="ic"><svg><use href="#i-ig"/></svg></span><span class="pf">Instagram</span><h4>今日からフリーランス</h4><span class="id">公式Instagram</span><p>フリーランスとして働くためのヒント</p></a>
+          <a class="sns" href="https://school.michiyuq.co.jp/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-web"/></svg></span><span class="pf">Web</span><h4>ミチユク広報ゼミ</h4><span class="id">school.michiyuq.co.jp</span><p>講座の詳細・説明会</p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt contact">
+    <div class="wrap rv">
+      <svg class="leaf" style="margin:0 auto 18px" aria-hidden="true"><use href="#i-leaf"/></svg>
+      <p class="en">Contact</p>
+      <p>広報支援、AI研修・セミナー登壇、取材のご依頼は、MICHIYUQの公式サイトからお気軽にご連絡ください。</p>
+      <a class="btn" href="https://michiyuq.co.jp/" target="_blank" rel="noopener">お問い合わせ<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </section>
 </main>
 
-<footer><a href="https://www.instagram.com/crescent.clarity/" target="_blank" rel="noopener">Instagram</a><span>© 2026 Yuumi Maruyama</span></footer>
-
-<div class="modal" id="modal" aria-hidden="true">
-  <div class="modal-box" role="dialog" aria-modal="true">
-    <div class="modal-media" id="mMedia"></div>
-    <div class="modal-body">
-      <button class="close" id="mClose" aria-label="閉じる">×</button>
-      <p class="cat" id="mCat"></p>
-      <h3 id="mTitle"></h3>
-      <p id="mText"></p>
-      <div class="tags" id="mTags"></div>
-      <a class="btn" id="mLink" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
-</div>
+<footer>
+  <div class="wrap"><span class="en">MICHIYUQ Inc.</span><span>© 2026 Yuumi Maruyama</span></div>
+</footer>
 
 <script>
-const ZEMI = "https://school.michiyuq.co.jp/";
-const IG = code => `https://www.instagram.com/p/${code}/`;
-
-/* ===== 作品データ（ここを書き換えると一覧が変わります） ===== */
-const WORKS = [
-  {
-    cat:"school", label:"SCHOOL", title:"ミチユク広報ゼミ",
-    type:"img", src:ZEMI+"ogp.png", ratio:"r169",
-    text:"未経験から広報を体系的に学び、独立までをサポートする実践型のオンライン講座です。\n全10章のカリキュラム（資料約200ページ・動画講義約10時間）に加えて、週1回のQ&A音声ラジオや少人数の相談会で、受講生に伴走しています。",
-    tags:["講座設計","講師","コミュニティ運営"], link:ZEMI, linkText:"ゼミサイトを見る"
-  },
-  {
-    cat:"brand", label:"BRAND / INSTAGRAM", title:"Crescent Clarity ― ブランドビジュアル",
-    type:"ig", code:"Dfq1MhikuL7", ratio:"r45",
-    text:"迷いながらも前に進む女性に寄り添う、カジュアルジュエリーブランド「Crescent Clarity」。\nブランドの立ち上げから、Instagramでの世界観づくりまでを手がけています。",
-    tags:["ブランド立ち上げ","Instagram運用","ビジュアル"], link:IG("Dfq1MhikuL7"), linkText:"Instagramで見る"
-  },
-  {
-    cat:"pr", label:"PR CONSULTING", title:"企業の広報支援",
-    type:"type", tone:"t-navy", ratio:"r34",
-    big:"文具・広告・テック・不動産。<br>業界をこえて、広報を伴走。", small:"プレスリリース／メディアリレーションズ／年間広報計画／SNS",
-    text:"大手文具メーカー、広告代理店、上場テック系企業、急成長中の不動産会社などの広報を、チームで継続的に支援しています。\nプレスリリースの企画・執筆、メディアリストの作成とアプローチ、年間広報計画の設計、SNS運用まで、幅広く対応しています。",
-    tags:["プレスリリース","メディアリレーションズ","年間計画","SNS"], link:"https://michiyuq.co.jp/", linkText:"MICHIYUQのサイトへ"
-  },
-  {
-    cat:"sns", label:"INSTAGRAM / REEL", title:"「今日からフリーランス」トーク動画 ― わーままトーク",
-    type:"ig", code:"Dfb7TcFBb4v", ratio:"r45",
-    text:"フリーランスの働き方を発信するInstagramアカウント「今日からフリーランス」のトーク動画です。\nフリーランスとして働く3人で、仕事と子育てのリアルを語りました。",
-    tags:["動画出演","フリーランス","働き方"], link:IG("Dfb7TcFBb4v"), linkText:"Instagramで見る"
-  },
-  {
-    cat:"school", label:"MEDIA", title:"『日経ウーマン』2026年9月号に掲載",
-    type:"img", src:ZEMI+"assets/img/magazine_image.webp", ratio:"r169",
-    text:"『日経ウーマン』2026年9月号（2026年8月6日発売）で、ミチユク広報ゼミを紹介していただきました。",
-    tags:["メディア掲載","広報ゼミ"], link:ZEMI, linkText:"ゼミサイトを見る"
-  },
-  {
-    cat:"brand", label:"BRAND / INSTAGRAM", title:"Crescent Clarity ― ジュエリー",
-    type:"ig", code:"DfqnanlkunG", ratio:"r45",
-    text:"毎日の装いになじむ、さりげなく光るジュエリー。商品の魅力が伝わる投稿づくりを大切にしています。",
-    tags:["商品ビジュアル","Instagram運用"], link:IG("DfqnanlkunG"), linkText:"Instagramで見る"
-  },
-  {
-    cat:"brand", label:"MEDIA", title:"『andGIRL PLUS』2026年10月号に掲載",
-    type:"type", tone:"t-moon", ratio:"r11",
-    big:"andGIRL PLUS<br>2026年10月号", small:"Crescent Clarity が掲載されました",
-    text:"『andGIRL PLUS』2026年10月号で、Crescent Clarityを掲載していただきました。",
-    tags:["メディア掲載","Crescent Clarity"], link:"https://www.instagram.com/crescent.clarity/", linkText:"Instagramを見る"
-  },
-  {
-    cat:"sns", label:"INSTAGRAM / REEL", title:"「今日からフリーランス」トーク動画 ― Z世代の働き方",
-    type:"ig", code:"DfHbNNXB93H", ratio:"r45",
-    text:"「Z世代の働き方、経営者からはどう見えてる？」をテーマにしたトーク動画です。\n会社員とフリーランス、どちらが正解かではなく「自分に合った働き方を選べること」について話しました。",
-    tags:["動画出演","キャリア","働き方"], link:IG("DfHbNNXB93H"), linkText:"Instagramで見る"
-  },
-  {
-    cat:"pr", label:"IN-HOUSE PR", title:"ひとり広報としての立ち上げ",
-    type:"type", tone:"t-cream", ratio:"r45",
-    num:"100+", big:"年間のセミナー企画運営", small:"ECマーケティング会社にて（2021〜2024）<br>リブランディング／SNS立ち上げ／出版プロデュース",
-    text:"ECマーケティング会社で、未経験からひとり広報に。\n入社から約1年でリブランディングを主導し、SNSをゼロから立ち上げました。年間100回以上のセミナーの企画運営、代表の出版プロデュース、採用広報・事業広報・メディアリレーションズも担当しました。",
-    tags:["インハウス広報","リブランディング","セミナー","出版"], link:"", linkText:""
-  },
-  {
-    cat:"brand", label:"BRAND / INSTAGRAM", title:"Crescent Clarity ― モデルビジュアル",
-    type:"ig", code:"DfoFE93SdE2", ratio:"r45",
-    text:"モノクロで表現した、ブランドの静かな世界観。",
-    tags:["ビジュアル","Instagram運用"], link:IG("DfoFE93SdE2"), linkText:"Instagramで見る"
-  },
-  {
-    cat:"school", label:"SCHOOL", title:"受講生のキャリアづくりを伴走",
-    type:"type", tone:"t-sky", ratio:"r34",
-    big:"広報で、<br>私らしくはたらく。", small:"営業職からのキャリアチェンジ、企業広報の副業化、フリーランス広報としての独立など",
-    text:"ゼミでは、学ぶだけで終わらないよう、提案資料のテンプレートや少人数の相談会を用意しています。\n営業職から広報へのキャリアチェンジ、企業広報の副業化など、受講生それぞれの「はたらき方」を応援しています。",
-    tags:["受講生サポート","キャリア支援"], link:ZEMI, linkText:"ゼミサイトを見る"
-  }
-];
-
-/* ===== 描画 ===== */
-const grid = document.getElementById("worksGrid");
-
-function typeHTML(w){
-  return `<div class="type ${w.tone}">
-    <div>${w.num ? `<div class="num">${w.num}</div>` : ""}<div class="big">${w.big}</div></div>
-    <div class="small">${w.small}</div></div>`;
-}
-
-WORKS.forEach((w,i)=>{
-  const el = document.createElement("button");
-  el.className = "card";
-  el.dataset.cat = w.cat;
-  el.dataset.i = i;
-  let inner = "";
-  if(w.type==="img") inner = `<img src="${w.src}" alt="${w.title}" loading="lazy">`;
-  if(w.type==="ig")  inner = `<span class="ig-badge">Instagram</span><iframe data-src="${IG(w.code)}embed/" title="${w.title}" loading="lazy" scrolling="no" tabindex="-1"></iframe>`;
-  if(w.type==="type") inner = typeHTML(w);
-  el.innerHTML = `<div class="thumb ${w.ratio}">${inner}</div>
-    <div class="meta"><p class="cat">${w.label}</p><h3>${w.title}</h3></div>`;
-  grid.appendChild(el);
-});
-
-/* Instagram埋め込みを、写真部分だけ見えるようにトリミング */
-const IG_HEADER = 56;
-function fitIG(){
-  document.querySelectorAll(".thumb iframe").forEach(f=>{
-    const box = f.parentElement;
-    const w = box.clientWidth;
-    f.style.width = w + "px";
-    f.style.top = -IG_HEADER + "px";
-    f.style.height = (w*1.25 + IG_HEADER + 400) + "px";
-  });
-}
-
-/* スクロールで表示 */
-const io = new IntersectionObserver(es=>{
-  es.forEach(e=>{
-    if(e.isIntersecting){
-      const f = e.target.querySelector("iframe[data-src]");
-      if(f){ f.src = f.dataset.src; f.removeAttribute("data-src"); }
-      e.target.classList.add("is-in");
-      io.unobserve(e.target);
-    }
-  });
-},{rootMargin:"200px"});
-document.querySelectorAll(".card").forEach(c=>io.observe(c));
-fitIG(); addEventListener("resize", fitIG);
-
-/* フィルター */
-document.querySelectorAll(".filter button").forEach(b=>{
-  b.addEventListener("click",()=>{
-    document.querySelectorAll(".filter button").forEach(x=>x.classList.remove("is-active"));
-    b.classList.add("is-active");
-    const f = b.dataset.filter;
-    document.querySelectorAll(".card").forEach(c=>{
-      c.classList.toggle("is-hidden", f!=="all" && c.dataset.cat!==f);
-    });
-    fitIG();
-  });
-});
-
-/* モーダル */
-const modal = document.getElementById("modal");
-const $ = id => document.getElementById(id);
-grid.addEventListener("click",e=>{
-  const card = e.target.closest(".card"); if(!card) return;
-  const w = WORKS[card.dataset.i];
-  let media = "";
-  if(w.type==="img") media = `<img src="${w.src}" alt="${w.title}">`;
-  if(w.type==="ig")  media = `<iframe src="${IG(w.code)}embed/" title="${w.title}" scrolling="no"></iframe>`;
-  if(w.type==="type") media = typeHTML(w);
-  $("mMedia").innerHTML = media;
-  $("mCat").textContent = w.label;
-  $("mTitle").textContent = w.title;
-  $("mText").textContent = w.text;
-  $("mTags").innerHTML = w.tags.map(t=>`<span>${t}</span>`).join("");
-  if(w.link){ $("mLink").href = w.link; $("mLink").textContent = w.linkText + " ↗"; $("mLink").style.display = ""; }
-  else { $("mLink").style.display = "none"; }
-  modal.classList.add("is-open"); modal.setAttribute("aria-hidden","false");
-  document.body.style.overflow = "hidden";
-});
-function closeModal(){ modal.classList.remove("is-open"); modal.setAttribute("aria-hidden","true"); $("mMedia").innerHTML=""; document.body.style.overflow=""; }
-$("mClose").addEventListener("click", closeModal);
-modal.addEventListener("click", e=>{ if(e.target===modal) closeModal(); });
-addEventListener("keydown", e=>{ if(e.key==="Escape") closeModal(); });
-
-/* ナビの現在地 */
-const secs = ["works","profile","contact"].map(id=>document.getElementById(id));
-addEventListener("scroll",()=>{
-  document.querySelector("header").classList.toggle("is-scrolled", scrollY > 40);
-  let cur = "works";
-  secs.forEach(s=>{ if(s.getBoundingClientRect().top < innerHeight*0.4) cur = s.id; });
-  document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("is-active", a.dataset.nav===cur));
-},{passive:true});
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>20),{passive:true});
+const btn=document.querySelector('.menu-btn');
+btn.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');btn.setAttribute('aria-expanded',o)});
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');btn.setAttribute('aria-expanded',false)}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
